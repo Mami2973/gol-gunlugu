@@ -1,0 +1,8 @@
+{
+  "appId": "com.golgunlugu.app",
+  "appName": "Göl Günlüğü",
+  "webDir": "www",
+  "backgroundColor": "#1f8a9e",
+  "ios": { "contentInset": "never", "backgroundColor": "#1f8a9e" },
+  "android": { "backgroundColor": "#1f8a9e" }
+}

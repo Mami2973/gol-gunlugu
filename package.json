@@ -1,0 +1,23 @@
+{
+  "name": "gol-gunlugu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Göl Günlüğü – balık tutma ve akvaryum oyunu (Android & iOS)",
+  "scripts": {
+    "prepare-web": "node scripts/copy-three.js",
+    "assets": "npx capacitor-assets generate --iconBackgroundColor #1f8a9e --splashBackgroundColor #1f8a9e",
+    "sync": "npm run prepare-web && npx cap sync",
+    "android": "npm run sync && npx cap open android",
+    "ios": "npm run sync && npx cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.0",
+    "@capacitor/core": "^6.1.0",
+    "@capacitor/ios": "^6.1.0",
+    "three": "0.128.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.1.0"
+  }
+}
